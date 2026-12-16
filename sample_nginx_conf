@@ -24,9 +24,9 @@ server {
 	server_name _;
 
 	location /slides/ {
-		alias /var/www/html/slides-test/;
-		autoindex on;
-		autoindex_format json;
-		add_header Cache-Control "no-store";
+		alias /var/www/html/<DIRECTORY WHERE SLIDES ARE STORE IN PNG FORMAT>/; #Directory where slides are stored
+		autoindex on; #Needed so the HTML page knows what files are avalable
+		autoindex_format json; #Formats auto index into JSON for index.html to read
+		add_header Cache-Control "no-store"; #Turn off cahcing so files update automatically
 	}
 }
