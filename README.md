@@ -1,4 +1,4 @@
-#HTML Slide Cycler using NGINX
+# HTML Slide Cycler using NGINX
 
 A single HTML file to cycle through PNG images in a directory
 
